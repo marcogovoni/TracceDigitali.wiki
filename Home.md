@@ -1,8 +1,8 @@
-Inizia da questa pagina: qui trovi le indicazioni per consultare TracceDigitali.
+### Inizia da questa pagina: qui trovi le indicazioni per consultare TracceDigitali.
 
 ***
 
-Ecco cosa puoi trovare nelle pagine di questa Wiki.
+Ecco cosa puoi trovare nelle pagine di questa Wiki:
  
 |Pagina|A cosa serve|Link|
 |-----|-----|-----|
@@ -13,3 +13,5 @@ Ecco cosa puoi trovare nelle pagine di questa Wiki.
 |**Domain Threat Analisys**|Strumenti e processi per una prima analisi delle informazioni riconducibili ad un dominio|Link|
 |**Shodan**|Alcune chiavi di ricerca (dorks) e appunti su Shodan|Link|
 |**Cybercrime Research Resources**|La lista delle fonti utilizzate per le ricerche di informazioni sul Dark Web. Blog, Marketplace, Combolist, Canali Telegram. Al momento questo repository è privato in quanto contiene informazioni che vanno trattate con cura, non adatte a chi non ha dimestichezza con questi ambiti di ricerca.|Link|
+
+Se hai domande, puoi creare una nuova discussione **[cliccando qui](https://github.com/marcogovoni/TracceDigitali/discussions)**
