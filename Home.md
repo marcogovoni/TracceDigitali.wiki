@@ -10,7 +10,7 @@ Ecco cosa puoi trovare nelle pagine di questa Wiki:
 |**Email Compromesse**|Cosa significa avere una o più email compromesse? Come faccio a verificare se la mia email oppure quelle della mia azienda sono compromesse?|[Vai](https://github.com/marcogovoni/TracceDigitali/wiki/Email-Compromesse)|
 |**OSINT Web Tools**|Una serie di strumenti web, semplici da utilizzare, per la raccolta informazioni.|[Vai](https://github.com/marcogovoni/TracceDigitali/wiki/OSINT-Web-Tools)|
 |**OSINT Notes**|Appunti, modalità, approcci, relativi al mondo OSINT|Coming Soon|
-|**Domain Threat Analisys**|Strumenti e processi per una prima analisi delle informazioni riconducibili ad un dominio|Coming Soon|
+|**Domain Threat Analisys**|Strumenti e processi per una prima analisi delle informazioni riconducibili ad un dominio|[Vai](https://github.com/marcogovoni/TracceDigitali/wiki/Domain-Threat-Analisys)|
 |**Shodan**|Alcune chiavi di ricerca (dorks) e appunti su Shodan|Coming Soon|
 |**Cybercrime Research Resources**|La lista delle fonti utilizzate per le ricerche di informazioni sul Dark Web. Blog, Marketplace, Combolist, Canali Telegram. Al momento questo repository è privato in quanto contiene informazioni che vanno trattate con cura, non adatte a chi non ha dimestichezza con questi ambiti di ricerca.|Link|
 
