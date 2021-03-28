@@ -7,7 +7,7 @@ Ecco cosa puoi trovare nelle pagine di questa Wiki:
 |Pagina|A cosa serve|Link|
 |----------|---|---|
 |**Blog, liste e account**|Una mia selezione di risorse OSINT interessanti da seguire _per iniziare._|[Vai](https://github.com/marcogovoni/TracceDigitali/wiki/Blog,-liste-e-account-da-seguire)|
-|**Email Compromesse**|Cosa significa avere una o più email compromesse? Come faccio a verificare se la mia email oppure quelle della mia azienda sono compromesse?|Coming Soon|
+|**Email Compromesse**|Cosa significa avere una o più email compromesse? Come faccio a verificare se la mia email oppure quelle della mia azienda sono compromesse?|[Vai](https://github.com/marcogovoni/TracceDigitali/wiki/Email-Compromesse)|
 |**OSINT Web Tools**|Una serie di strumenti web, semplici da utilizzare, per la raccolta informazioni.|[Vai](https://github.com/marcogovoni/TracceDigitali/wiki/OSINT-Web-Tools)|
 |**OSINT Notes**|Appunti, modalità, approcci, relativi al mondo OSINT|Coming Soon|
 |**Domain Threat Analisys**|Strumenti e processi per una prima analisi delle informazioni riconducibili ad un dominio|Coming Soon|
