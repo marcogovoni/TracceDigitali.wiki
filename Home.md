@@ -1,4 +1,7 @@
 Inizia da questa pagina: qui trovi le indicazioni per consultare TracceDigitali.
+
+***
+
 Ecco cosa puoi trovare nelle pagine di questa Wiki.
 
 ### Blog, liste e account
