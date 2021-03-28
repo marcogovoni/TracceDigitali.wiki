@@ -9,4 +9,4 @@ All'interno del repository:
 * Indirizzi web (surface e dark) con informazioni utili
 * Indicatori di Compromissione (IOC)
 
-Per avere l'accesso al repository, [scrivimi](malto:info@marcogovoni.it).
+Per avere l'accesso al repository, [scrivimi](mailto:info@marcogovoni.it).
