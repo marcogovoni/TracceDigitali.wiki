@@ -1,9 +1,4 @@
 Inizia da questa pagina: qui trovi le indicazioni per consultare TracceDigitali.
-
-## Risorse correlate
-|[Il mio blog, newsletter+podcast settimanale](https://marcogovoni.it)|[Il Canale Telegram](https://t.me/cronachedigitali)
-|--|--|
-
 Ecco cosa puoi trovare nelle pagine di questa Wiki.
 
 ### Blog, liste e account
