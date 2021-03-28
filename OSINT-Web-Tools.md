@@ -1,4 +1,4 @@
-## [Raccolta informazioni: Strumenti Web](#strumenti-web)
+## Raccolta informazioni: Strumenti Web
   
 |Titolo|Link|A cosa serve|Note|
 |-----|-----|-----|-----|
@@ -11,7 +11,7 @@
 |Terrapattern|http://www.terrapattern.com/|Mappe Satellitari|Beta project|
 |Shodan|https://www.shodan.io/|Motore di rierca IOT|Il "Google" degli oggetti internet|
 
-## [Quali impronte lasciamo visitando un link?](#impronte)
+## Quali impronte lasciamo visitando un link?
 Per sapere quali dati pubblici lasciamo, semplicemente cliccando un link, puoi utilizzare i seguenti servizi. Ricorda che tutte queste informazioni possono essere utilizzate nella prima fase di un attacco, chiamata "Information Gathering" che ha appunto l'obiettivo di raccogliere dati sui bersagli e catalogarli.
 
 |Titolo|Link|
