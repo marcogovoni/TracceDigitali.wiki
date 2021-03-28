@@ -12,3 +12,5 @@ In secondo luogo, per una analisi più approfondita, è necessario utilizzare to
 
 ### Cosa devo fare se una mia email è compromessa?
 La cosa migliore da fare è cambiare subito tutte le password che - eventualmente - sono state riutilizzate associate a quella email. E soprattutto, usare una password con un livello di complessità tale da non essere trovata con metodi semplici e rudimentali.
+
+[Torna alla Home Page Wiki di TracceDigitali](https://github.com/marcogovoni/TracceDigitali/wiki)
