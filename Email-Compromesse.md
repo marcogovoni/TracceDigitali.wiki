@@ -8,7 +8,7 @@ Il problema principale è che molte volte oltre all'indirizzo email **viene sott
 ### Come faccio a sapere se uno o più email sono state compromesse?
 La prima cosa da fare è consultare il sito online [I Have Been Pwned](https://haveibeenpwned.com/) che appunto ci può dire se la nostra email fa parte di qualche data base oggetto di furto. 
 
-In secondo luogo, per una analisi più approfondita, è necessario utilizzare tool professionali che hanno accesso completo ai data base, così anche da poter verificare se la password è presente: [contattami](mailto:info@marcogovoni.it) per una prova senza impegno!
+> In secondo luogo, per una analisi più approfondita, è necessario utilizzare tool professionali che hanno accesso completo ai data base, così anche da poter verificare se la password è presente: [contattami](mailto:info@marcogovoni.it) per una prova senza impegno!`
 
 ### Cosa devo fare se una mia email è compromessa?
 La cosa migliore da fare è cambiare subito tutte le password che - eventualmente - sono state riutilizzate associate a quella email. E soprattutto, usare una password con un livello di complessità tale da non essere trovata con metodi semplici e rudimentali.
